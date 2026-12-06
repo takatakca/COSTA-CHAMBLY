@@ -57,3 +57,18 @@
 - Le classement spatial et les métadonnées média détaillées restent à compléter après inspection des originaux; aucune attribution de zone, date EXIF ou mesure n'est inventée.
 
 — Taktak
+
+
+## 2026-12-06 · Taktak · Réconciliation des pièces originales
+
+- Relecture directe des PDFs Drive : facture R2NETTE corrigée du 18 août 2026, reçu Recybac, note portes, rapport V9 et police SOP-5352.
+- Facture R2NETTE : référence R2N-COSTA-2026-001 et numéros TPS/TVQ sont imprimés; le paiement et les heures réelles restent non prouvés.
+- Recybac : reçu 787,58 $ TTC marqué PAYÉ le 24 août 2026, mais client indiqué « Chambly Pizzeria »; clarifier le lien avec l'assuré/demandeur.
+- Portes : 8 130 $ HT + TPS 406,50 $ + TVQ 810,97 $ = 9 347,47 $, différent de 9 922,34 $ communiqué; écart 574,87 $ à justifier.
+- Police SOP-5352 : assuré nommé Constantinos Chronis, entreprise individuelle, activité de propriétaire foncier; bâtiment assuré 967 170 $, franchise de base 2 500 $, règle proportionnelle 90 %, franchise spéciale eau 5 000 $, BA4 pertes de loyers 78 280 $.
+- PA6 et BA4 contiennent une exclusion pour un emplacement connu comme vacant/inoccupé/fermé plus de 30 jours consécutifs. L'avenant SOP-EBV1 est distinct et concerne le bris des machines. Aucune conclusion de couverture n'est tirée; périodes d'occupation et application des clauses à faire confirmer par l'assureur.
+- Le champ de contresignature de la police apparaît dans l'extraction texte; la signature elle-même doit être vérifiée visuellement sur la copie originale ou confirmée par le courtier.
+- Note détaillée ajoutée : dossier/REVUE_POLICE_SOP-5352.md. Matrice de contestation mise à jour pour refléter les pièces réelles et les écarts.
+- Aucun courriel externe, aucune demande à l'assureur, aucun paiement, achat ou abonnement effectué.
+
+— Taktak
