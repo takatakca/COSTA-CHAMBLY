@@ -25,10 +25,14 @@ Dépôt de coordination et de traçabilité des travaux de constitution du dossi
 
 Les rapports et versions de travail portent le préfixe `R2NETTE_Costa_Chambly_`; photos `PHOTO-COSTA-001…059`; vidéos `VIDEO-COSTA-001…017`; justificatifs `DOC-COSTA-001…002`.
 
-**Preuves originales et transcriptions détaillées :** conservées en archives exportables séparées, avec inventaires et empreintes SHA-256, non publiées dans ce dépôt public. Une copie du rapport interne seule ne remplace jamais les originaux. Les fichiers d'archives complets doivent être déposés dans un espace documentaire à accès restreint et identifiés dans le registre de garde.
+Le dépôt GitHub est public et contient des photographies du dossier. Les archives complètes, les transcriptions et les pièces complémentaires sont conservées séparément. Consulter la version à jour des pièces dans l’espace documentaire autorisé. Le registre public ne permet pas de confirmer leur versement dans le profil client.
 
 ## Lien avec BesoinAvocat
 
 Le dépôt applicatif `takatakca/BESOINAVOCAT.CA` est distinct : il ne doit pas contenir les données nominatives des dossiers réels ni les preuves originales sur sa branche publique. La création d'un véritable dossier dans le bureau privé de BesoinAvocat requiert un accès authentifié à ce portail. Le présent dépôt sert à préparer le dossier et les pièces à y importer.
 
-_Dernière mise à jour : 2026-11-18 (fraîcheur documentaire : Taktak, 2026-11-28). Agent : ChatGPT (documentation)._
+Les versions de facturation du 17 novembre sont conservées pour l’historique. Une version corrigée figure dans le dossier documentaire privé. Utiliser cette dernière pour identifier la date et la référence de la facture. Le règlement reste à justifier.
+
+Pour vérifier les liens locaux et les photographies indexées, exécuter `python3 -m unittest discover -s tests` depuis la racine du dépôt.
+
+_Mise à jour du registre le 5 décembre 2026. Codex pour Taktak._

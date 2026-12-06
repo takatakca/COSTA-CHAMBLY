@@ -37,4 +37,4 @@
 
 Chaque note doit distinguer **visible sur la pièce**, **déclaré par une personne**, **affirmé par un fournisseur**, **déduit** et **non établi**. Ne pas paraphraser des allégations en faits jugés. Préserver les originaux et leurs SHA-256.
 
-Ce dépôt est public : aucun visage, numéro de téléphone, déclaration policière non caviardée, facture nominative ni contenu d'un dossier privé n'est publié ici.
+Le dépôt est public et contient des photographies du dossier. Le registre de garde et les versions à jour des pièces se consultent dans l’espace documentaire autorisé.
