@@ -48,3 +48,12 @@
 - Aucun achat, abonnement, paiement, envoi externe, changement de Stripe, suppression ou altération d'original effectué.
 
 — Taktak
+
+
+## 2026-12-06 · Taktak · Registre de garde ajouté
+
+- Ajout d'un modèle vierge de chaîne de possession dans dossier/REGISTRE_CHAINE_DE_GARDE.md. Il n'invente aucune opération historique et prévoit SHA-256, dates/fuseaux, opérations, autorisations et preuves de transmission.
+- Mise à jour de l'analyse Encircle pour distinguer les fonctions annoncées chez le concurrent des améliorations documentaires réellement livrées ici.
+- Le classement spatial et les métadonnées média détaillées restent à compléter après inspection des originaux; aucune attribution de zone, date EXIF ou mesure n'est inventée.
+
+— Taktak
