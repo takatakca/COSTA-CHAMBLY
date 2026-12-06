@@ -34,3 +34,17 @@
 - Prochaine étape : obtenir les confirmations et documents manquants, puis compléter le dossier client privé Costa; préparer toute communication externe en brouillon seulement jusqu'à autorisation explicite de Matt par item.
 
 — Taktak
+
+
+## 2026-12-06 · Taktak · Finalisation documentaire et comparaison concurrentielle
+
+- Reprise du dépôt et des dossiers Drive : PR #3 CI vérifiée success; PR #1 et #2 déjà fusionnées. Aucune application web à déployer dans ce dépôt.
+- Création de la matrice de contestation reliant huit thèmes litigieux aux pièces, lacunes et demandes documentaires : dossier/MATRICE_CONTESTATION_EXPERT.md.
+- Analyse d'un seul concurrent direct de la documentation terrain après sinistre, Encircle : dossier/ANALYSE_CONCURRENT_ENCIRCLE.md. Les capacités sont citées à partir des pages officielles; aucun compte, essai, achat ou abonnement créé.
+- Les améliorations sans coût immédiates sont le registre de garde, l'index par zone, le journal d'événements et le rapport maître lié aux pièces. Les deux premiers livrables documentaires sont préparés; aucune mesure, heure, date de travaux ou preuve non fournie n'est inventée.
+- BesoinAvocat : la fiche Drive et le classement des pièces existent; l'enregistrement dans le profil privé Costa n'est toujours pas prouvé par une capture ou un reçu de portail. La session navigateur connectée n'est pas disponible dans ce contexte. Ne pas prétendre que le dossier est déposé.
+- Communications externes : lettre à l'expert repérée, toujours non envoyée selon les pièces lues. Aucun envoi sans approbation explicite de Matt pour cet item.
+- Bloqueurs propriétaire / tiers maintenus : rapport policier original et numéro RSL; identité/mandat du client; feuilles d'heures signées et dates J1–J4; preuve de paiement R2NETTE et détails fiscaux; preuve de paiement plomberie; facture détaillée des portes; bail et historique locatif; rapport complet de l'expert; confirmation de dépôt au portail.
+- Aucun achat, abonnement, paiement, envoi externe, changement de Stripe, suppression ou altération d'original effectué.
+
+— Taktak
