@@ -18,3 +18,42 @@
 - Le portail de production présente une page d’accueil publique. La validation du versement exige de retrouver les pièces en ouvrant le dossier depuis le profil client Costa. Aucun reçu de versement vérifié à cette étape.
 
 — Codex pour Taktak
+
+
+## 2026-12-05 · Taktak · Reprise et audit de l'état documentaire
+
+- Base vérifiée : `main` à `900b5e34452e`. PR #1 et #2 fusionnées; aucune PR ouverte et aucune issue ouverte dans COSTA-CHAMBLY au moment de la reprise.
+- PR #2 : contrôles du registre documentaire fusionnés; workflow GitHub Actions « Vérification du registre » terminé avec conclusion `success` le 2026-12-06 00:48 UTC.
+- Dépôt relu : README, WORKLOG, INDEX, CHRONOLOGIE, RAPPROCHEMENT_FINANCIER, TRACE_2026-11-18, facture R2NETTE et inventaire médias. Les contrôles antérieurs (79 liens, 59 photos concordantes, huit archives vidéo concordantes) ne sont pas répétés.
+- Drive relu : dossier maître COSTA et sous-dossier « Contestation expert »; lettre de contestation et contestation motivée datées du 25 novembre retrouvées; police d'assurance SOP-5352 (147 pages) présente dans le classement.
+- État factuel conservé : la contestation couvre plomberie/tuyaux, portes avant et arrière, nettoyage R2NETTE, équipements et pertes de loyers. Le dossier ne contient pas de preuve d'envoi à l'expert/assureur; aucun envoi n'a été effectué par cette reprise.
+- Finances : R2NETTE 10 347,75 $ TTC (document désigné facture, mais exécution, destinataire légal, numérotation fiscale et règlement non établis dans les pièces consultées); Recybac 787,58 $ TTC (reçu indiquant paiement); plomberie 1 724,63 $ TTC (solde/paiement non confirmé); portes 9 922,34 $ TTC déclaré dans la contestation, facture détaillée à obtenir. Éviter les doubles comptes entre provision conteneur de 600 $ et reçu Recybac de 685 $ HT.
+- Bloqueurs à fermer avant dossier final : (1) preuve de dépôt des pièces au profil client Costa dans BesoinAvocat; (2) confirmation du rapport policier original et numéro officiel; (3) identité légale et qualité du mandant; (4) feuilles d'heures signées et dates réelles J1–J4; (5) facture R2NETTE corrigée du 18 août 2026 et preuve de paiement; (6) pièces détaillées portes et plomberie; (7) bail et justificatifs de perte de loyers; (8) pièces/rapport complet de l'expert et réponse écrite; (9) inventaire des biens et statut de propriété; (10) vérification des droits d'accès et de conservation des preuves.
+- Sécurité documentaire : le dépôt GitHub est public et contient des photos; le classement Drive privé contient les originaux et pièces sensibles. Aucune modification de visibilité n'a été faite pendant cette reprise; décision de confidentialité à traiter séparément, sans supprimer ni altérer les originaux.
+- Aucune dépense, aucun achat, aucun abonnement, aucun envoi externe, aucune modification Stripe, aucune suppression de pièce, aucune déclaration de cause ou de responsabilité n'a été effectué.
+- Prochaine étape : obtenir les confirmations et documents manquants, puis compléter le dossier client privé Costa; préparer toute communication externe en brouillon seulement jusqu'à autorisation explicite de Matt par item.
+
+— Taktak
+
+
+## 2026-12-06 · Taktak · Finalisation documentaire et comparaison concurrentielle
+
+- Reprise du dépôt et des dossiers Drive : PR #3 CI vérifiée success; PR #1 et #2 déjà fusionnées. Aucune application web à déployer dans ce dépôt.
+- Création de la matrice de contestation reliant huit thèmes litigieux aux pièces, lacunes et demandes documentaires : dossier/MATRICE_CONTESTATION_EXPERT.md.
+- Analyse d'un seul concurrent direct de la documentation terrain après sinistre, Encircle : dossier/ANALYSE_CONCURRENT_ENCIRCLE.md. Les capacités sont citées à partir des pages officielles; aucun compte, essai, achat ou abonnement créé.
+- Les améliorations sans coût immédiates sont le registre de garde, l'index par zone, le journal d'événements et le rapport maître lié aux pièces. Les deux premiers livrables documentaires sont préparés; aucune mesure, heure, date de travaux ou preuve non fournie n'est inventée.
+- BesoinAvocat : la fiche Drive et le classement des pièces existent; l'enregistrement dans le profil privé Costa n'est toujours pas prouvé par une capture ou un reçu de portail. La session navigateur connectée n'est pas disponible dans ce contexte. Ne pas prétendre que le dossier est déposé.
+- Communications externes : lettre à l'expert repérée, toujours non envoyée selon les pièces lues. Aucun envoi sans approbation explicite de Matt pour cet item.
+- Bloqueurs propriétaire / tiers maintenus : rapport policier original et numéro RSL; identité/mandat du client; feuilles d'heures signées et dates J1–J4; preuve de paiement R2NETTE et détails fiscaux; preuve de paiement plomberie; facture détaillée des portes; bail et historique locatif; rapport complet de l'expert; confirmation de dépôt au portail.
+- Aucun achat, abonnement, paiement, envoi externe, changement de Stripe, suppression ou altération d'original effectué.
+
+— Taktak
+
+
+## 2026-12-06 · Taktak · Registre de garde ajouté
+
+- Ajout d'un modèle vierge de chaîne de possession dans dossier/REGISTRE_CHAINE_DE_GARDE.md. Il n'invente aucune opération historique et prévoit SHA-256, dates/fuseaux, opérations, autorisations et preuves de transmission.
+- Mise à jour de l'analyse Encircle pour distinguer les fonctions annoncées chez le concurrent des améliorations documentaires réellement livrées ici.
+- Le classement spatial et les métadonnées média détaillées restent à compléter après inspection des originaux; aucune attribution de zone, date EXIF ou mesure n'est inventée.
+
+— Taktak
