@@ -85,3 +85,16 @@
 - Aucune communication externe, aucun paiement, aucun achat, aucun abonnement et aucune modification d'original effectués.
 
 — Taktak
+
+
+## 2026-12-07 · Taktak · Contrôles arithmétiques, points clos et fichiers de reprise
+
+- Base : `main` à `cbd8305`; CI `registre` verte sur ce commit (6 décembre, 16 h 18 UTC), ce qui confirme le point laissé « en cours » dans la note Drive du 6 décembre.
+- Ajout de `tests/test_finances.py` : il recalcule la TPS et la TVQ de chaque ligne des tableaux financiers, vérifie les totaux, la ventilation en neuf postes (9 000 $ HT), le rapprochement sans double compte (22 092,45 $) et l'écart des portes. Un test de mutation confirme qu'un montant faussé fait échouer la CI.
+- Portes : 9 922,34 $ TTC correspond exactement à 8 630,00 $ HT, soit 500 $ HT de plus que les 8 130 $ déclarés. Il s'agit d'une déduction arithmétique : la facture détaillée reste requise.
+- Point du 18 novembre clos : `1000130174.jpg` est un doublon de `PHOTO-COSTA-009.jpg` (même taille, même MD5). Le fichier n'est pas ajouté.
+- Facture R2NETTE corrigée datée du 18 août 2026 : la date réelle d'émission doit être confirmée par Matt avant tout envoi (référence consignée comme préparée le 17 novembre; conteneur commandé le 24 août).
+- Fichiers de reprise standard ajoutés dans `docs/` (statut, file des tâches, passation, déploiement, décisions), avec un test de leurs liens. Détails dans `dossier/TRACE_2026-12-07.md`.
+- Aucun envoi externe, achat, paiement, changement de visibilité ou modification d'original. Aucun texte existant remplacé.
+
+— Taktak

@@ -11,6 +11,8 @@ Dépôt de coordination et de traçabilité des travaux de constitution du dossi
 - [Finances et justificatifs](dossier/RAPPROCHEMENT_FINANCIER.md)
 - [Protocole de numérisation / OCR](dossier/OCR_ET_ARCHIVAGE.md)
 - [Journal de préparation](WORKLOG.md)
+- [Matrice de contestation de l'expert](dossier/MATRICE_CONTESTATION_EXPERT.md) · [Revue de la police d'assurance](dossier/REVUE_POLICE_SOP-5352.md) · [Registre de chaîne de garde](dossier/REGISTRE_CHAINE_DE_GARDE.md)
+- Reprise par un agent : [état du projet](docs/PROJECT_STATUS.md), [file des tâches](docs/TASK_QUEUE.md), [passation](docs/AGENT_HANDOFF.md), [décisions](docs/DECISIONS.md), [déploiement](docs/DEPLOYMENT.md)
 
 ## Portée et état de la constitution (18 novembre 2026)
 
@@ -36,3 +38,7 @@ Les versions de facturation du 17 novembre sont conservées pour l’historique.
 Pour vérifier les liens locaux et les photographies indexées, exécuter `python3 -m unittest discover -s tests` depuis la racine du dépôt.
 
 _Mise à jour du registre le 5 décembre 2026. Codex pour Taktak._
+
+Depuis le 7 décembre 2026, la même commande recalcule aussi la TPS, la TVQ et les totaux du rapprochement financier (`tests/test_finances.py`). La CI « Vérification du registre » l'exécute à chaque PR.
+
+_Mise à jour du 7 décembre 2026 — Taktak._
