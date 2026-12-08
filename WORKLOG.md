@@ -98,3 +98,12 @@
 - Aucun envoi externe, achat, paiement, changement de visibilité ou modification d'original. Aucun texte existant remplacé.
 
 — Taktak
+
+
+## 2026-12-08 · Taktak · Revérification et courriel de fin bloqué
+
+- État revérifié après la pause : `main` à `1c8b78a`, CI `registre` verte, aucune PR ni issue ouverte, note Drive du 7 décembre relue et conforme.
+- Aucun travail d'agent restant sans pièce ou décision nouvelle (voir `docs/TASK_QUEUE.md`).
+- **Blocage :** le courriel « TERMINÉ — COSTA-CHAMBLY » à `takatak@muse.ai` n'est pas parti. Le connecteur Gmail demande une nouvelle connexion (deux essais). Resend est interdit et aucun autre service n'est autorisé. Le texte est prêt dans `docs/COURRIEL_TERMINE_2026-12-08.md`.
+
+— Taktak
