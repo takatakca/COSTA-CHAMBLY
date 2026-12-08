@@ -107,3 +107,11 @@
 - **Blocage :** le courriel « TERMINÉ — COSTA-CHAMBLY » à `takatak@muse.ai` n'est pas parti. Le connecteur Gmail demande une nouvelle connexion (deux essais). Resend est interdit et aucun autre service n'est autorisé. Le texte est prêt dans `docs/COURRIEL_TERMINE_2026-12-08.md`.
 
 — Taktak
+
+
+## 2026-12-08 · Taktak · Reprise documentaire 14 h 13 HNE
+
+- README, WORKLOG, PROJECT_STATUS, TASK_QUEUE, AGENT_HANDOFF et note Drive du 7 décembre relus; deux brouillons de contestation relus. Inventaire ciblé des dossiers privés et recherche Gmail/Drive effectués. Aucune nouvelle pièce originale prioritaire identifiée dans les résultats examinés; recherche non exhaustive.
+- Bordereau de préparation actualisé dans le journal privé; dossier non certifié et non transmissible en l'état. Les réserves antérieures restent ouvertes. Aucun original modifié, aucun envoi à un tiers du dossier. Transmission réservée au propriétaire.
+
+— Taktak
