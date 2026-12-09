@@ -124,3 +124,14 @@
 - Aucun original modifié, aucun envoi aux intervenants du dossier. Dossier non finalisé; attendre les pièces et décisions du propriétaire. Nouvelle CI du présent addendum à vérifier.
 
 — Taktak
+
+
+## 2026-12-09 · Taktak · Reprise ciblée 11 h 25 HNE
+
+- CI du commit `e545b1e5f76b334fa109df487cff324d012645a3` : workflow 48325347219, run 16, `completed/success`.
+- GitHub WORKLOG, TASK_QUEUE et journal Drive relus avant reprise. Recherche ciblée Drive (libellés « mise en demeure », 20 avril 2026, Chambly, 1336 avenue Bourgogne, 616 rue Saint-Pierre, Constantinos Chronis) et Gmail (fenêtre du 20 avril, puis réceptions depuis le 9 décembre) effectuée.
+- Résultat : aucun original de la mise en demeure du 20 avril identifié. Un fichier de correspondances « Expert Dufourd » contient un courriel du 20 avril 2026 de Me Christian Dufourd, relatif à une autre affaire / dossier d'équipements; il n'est pas la mise en demeure Chambly et n'est pas versé au dossier Costa. Ne pas le confondre ni l'importer. Aucun nouveau courriel entrant Costa pertinent identifié depuis la reprise précédente.
+- Autres recherches spécifiques : aucune pièce authentifiée nouvelle. 0/6 priorités nouvelles. La mention de page 2 du V9 reste une référence secondaire, pas l'original.
+- Aucun envoi aux parties, aucun original modifié. Dossier non finalisé. CI de ce commit seulement vérifiée; aucune nouvelle modification code.
+
+— Taktak
