@@ -115,3 +115,12 @@
 - Bordereau de préparation actualisé dans le journal privé; dossier non certifié et non transmissible en l'état. Les réserves antérieures restent ouvertes. Aucun original modifié, aucun envoi à un tiers du dossier. Transmission réservée au propriétaire.
 
 — Taktak
+
+
+## 2026-12-09 · Taktak · Reprise 09 h 32 HNE
+
+- Journaux GitHub et Drive relus. CI du commit bdd0d957 : workflow 48139665869, completed/success, contrôle clos.
+- Recherches ciblées de nouvelles réceptions et de pièces historiques; aucune des six pièces prioritaires originales retrouvée dans les résultats examinés. Fiche V10 et transcription V9 relues pour localiser les références existantes; repères privés consignés dans Drive. Aucune réserve probatoire levée par simple mention documentaire.
+- Aucun original modifié, aucun envoi aux intervenants du dossier. Dossier non finalisé; attendre les pièces et décisions du propriétaire. Nouvelle CI du présent addendum à vérifier.
+
+— Taktak
