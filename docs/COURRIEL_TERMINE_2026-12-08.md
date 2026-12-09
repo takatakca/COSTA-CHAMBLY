@@ -30,3 +30,5 @@ CE QUI RESTE
 - Pièces à obtenir : voir [TASK_QUEUE](TASK_QUEUE.md), points 5 à 14.
 
 — Taktak
+
+**Mise à jour du 9 décembre 2026 — blocage levé.** Gmail répond de nouveau. Des courriels « TERMINÉ — COSTA-CHAMBLY » sont partis le 8 décembre (06 h 25 UTC) et le 9 décembre (14 h 34 UTC); un courriel « TERMINÉ — COSTA » est parti le 8 décembre (19 h 15 UTC). Le texte ci-dessus reste à titre d'historique. — Taktak
