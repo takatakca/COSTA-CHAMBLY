@@ -42,3 +42,16 @@ _Mise à jour : 7 décembre 2026 — Taktak._ Les tâches sont classées par pri
 - 5 décembre 2026 : vérification des 79 liens, des 59 photos et des huit archives vidéo.
 
 — Taktak
+
+## Ajouts du 9 décembre 2026 — Taktak
+
+Repris de l'addendum Drive du 8 décembre (bordereau interne). Les noms des personnes restent dans Drive.
+
+| # | Tâche | Ferme quoi | Responsable |
+|---|---|---|---|
+| 19 | Bail signé et coordonnées du contact chez Costa | Perte de loyers (BA4), occupation | Costa / Matt |
+| 20 | Originaux des mises en demeure des 17 et 20 avril 2026, avec preuves de transmission | Chronologie antérieure au sinistre; seule une mention secondaire existe (transcription V9, p. 2) | Matt |
+| 21 | Bon de travail et rapport du plombier (nom dans la transcription V9, p. 70–71) | Complète le nº 11 | Matt / plombier |
+| 22 | Retirer de la lettre à l'expert tout lien de partage non autorisé avant validation (la lettre cite un dossier Drive) | Envoi du nº 3 | Agent, sur instruction de Matt |
+
+— Taktak

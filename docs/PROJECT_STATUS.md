@@ -41,3 +41,19 @@ Ces montants ne forment pas automatiquement un total réclamable; la provision d
 Le travail documentaire réalisable sans pièce nouvelle est fait et versionné. Le dossier ne sera complet, au sens probatoire et pour un dépôt chez l'assureur, qu'après réception et vérification des pièces de la [file des tâches](TASK_QUEUE.md) et l'accord de Matt pour chaque envoi.
 
 — Taktak
+
+## Vérification du 9 décembre 2026 (soir) — Taktak
+
+| Point | État | Preuve |
+|---|---|---|
+| CI de `main` | Verte | Commit `8fc8e0d`, run 48349023854 (nº 17), `completed/success` |
+| Tests locaux sur `main` | 11 OK | `python3 -m unittest discover -s tests` |
+| PR et issues ouvertes | 0 / 0 | API GitHub |
+| Nouvelles réceptions Costa dans Gmail depuis le 9 décembre | Aucune | Recherche : Costa, Chambly, 1336, Bourgogne, SOP-5352, R2NETTE, Recybac |
+| Nouveaux fichiers dans le dossier Drive maître depuis le 7 décembre | Aucun | Seule la note du 7 décembre a reçu des addenda (8 et 9 décembre) |
+| Pièces prioritaires authentifiées | 0 sur 6 | Passes du 8 et du 9 décembre |
+| Courriel de fin | Blocage du 8 décembre levé : Gmail répond, envois faits le 8 et le 9 décembre | Boîte d'envoi Gmail |
+
+Aucune tâche d'agent ne reste exécutable sans pièce nouvelle ou décision de Matt.
+
+— Taktak

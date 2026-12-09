@@ -135,3 +135,16 @@
 - Aucun envoi aux parties, aucun original modifié. Dossier non finalisé. CI de ce commit seulement vérifiée; aucune nouvelle modification code.
 
 — Taktak
+
+
+## 2026-12-09 · Taktak · Vérification de fin 17 h 10 HNE
+
+- GitHub et Drive relus : WORKLOG (passes du 8 et du 9 décembre), note Drive du 7 décembre et ses trois addenda.
+- CI du commit `8fc8e0d448ae37f2d62decc07b4ffbb7276876f6` : run 48349023854 (nº 17), `completed/success`. Le point « nouvelle CI à vérifier » est clos. 11 tests OK en local; 0 PR et 0 issue ouvertes.
+- Gmail depuis le 9 décembre : aucune réception Costa. Drive : aucun nouveau fichier dans le dossier maître depuis le 7 décembre.
+- Blocage du courriel de fin (8 décembre) levé : Gmail répond, et des envois sont faits le 8 et le 9 décembre. Mise à jour ajoutée à `docs/COURRIEL_TERMINE_2026-12-08.md`.
+- Ajouts datés dans `docs/PROJECT_STATUS.md` et `docs/TASK_QUEUE.md`. Les tâches nº 19 à 22 sont reprises du bordereau Drive du 8 décembre; les noms des personnes restent hors du dépôt public.
+- État : 0 pièce prioritaire sur 6 authentifiée. Aucune tâche d'agent exécutable sans pièce ou décision de Matt. Le dossier n'est pas finalisable au sens probatoire. Aucun envoi aux intervenants, aucun original modifié.
+- Courriel de fin de cette passe : envoyé après la fusion; l'identifiant Gmail est consigné dans la note Drive du 9 décembre (soir).
+
+— Taktak
